@@ -1,0 +1,21 @@
+BIỆT ĐỘI DIỆT GIÁN – HƯỚNG DẪN CHẠY THỬ
+
+1. Chạy trên máy tính
+   - Mở app/index.html bằng Chrome hoặc Edge (bật chế độ giả lập điện thoại F12 > Ctrl+Shift+M cho đúng khung dọc).
+   - Chơi ngay > Dọn sạch căn nhà · Dễ > chạm con gián có bàn tay chỉ. Bấm nút II để tạm dừng.
+
+2. Thử nhanh cho QA
+   - Mở index.html (hoặc link GitHub Pages https://hiepkod2005.github.io/biet-doi-diet-gian-cholon/) > bánh răng Cài đặt > Công cụ thử game:
+     Thử màn 100 (vào thẳng Nữ Hoàng) · Đầy lượt (10 Mạng, +500 Bánh Vụn để mua vũ khí) ·
+     Sang ngày mới (+5 Mạng, reset nhiệm vụ, reset Xu hôm nay) · Mở hết màn (mở cả chế độ Khó) ·
+     Xóa dữ liệu thử.
+   - Bản test lưu riêng, không đụng dữ liệu của app/index.html.
+
+3. Đưa lên server / webview
+   - Chỉ cần 1 file app/index.html (ảnh, phông đã nhúng sẵn, không gọi ra mạng).
+   - Đặt vào thư mục web tĩnh, mở bằng URL trong webview của App.
+   - Không đưa bản demo lên App. Không dùng dữ liệu thử để cộng thưởng thật.
+
+4. Sửa và đóng gói lại
+   - Sửa src/game.html, rồi chạy: python3 src/build.py --repo
+   - Script tạo lại app/index.html (bản App) và index.html (bản test).
