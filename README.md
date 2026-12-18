@@ -11,7 +11,7 @@ Game phản xạ một chạm của Điện Máy Chợ Lớn: đập gián, né 
 |---|---|
 | `app/index.html` | **Bản đưa vào App.** Game hoàn chỉnh, 1 file duy nhất (CSS, JS, ảnh, phông nhúng sẵn). Không có nút test. |
 | `index.html` | Bản test cho GitHub Pages. Cùng game, có thêm Cài đặt > **Công cụ thử game** (Thử màn 100, Đầy lượt +500 Bánh Vụn, Sang ngày mới, Mở hết màn, Xóa dữ liệu thử). Không đưa lên App. Lưu riêng, không đụng dữ liệu bản thật. |
-| `banner/biet-doi-diet-gian-banner-app-750x500.webp` | **Banner thẻ game trên App**, 3:2, nên dùng (~75KB). Có bản `.png` cùng cỡ. |
+| `banner/biet-doi-diet-gian-banner-app-750x500.webp` | **Banner thẻ game trên App**, 3:2, nên dùng (~110KB). Có bản `.png` cùng cỡ. |
 | `banner/biet-doi-diet-gian-banner-app-1500x1000.png` | Bản @2x của banner. |
 | `banner/biet-doi-diet-gian-keyvisual-goc.png` | Ảnh gốc ChatGPT 1536×1024. |
 | `icon/` | Icon 192/512px, `apple-touch-icon.png` 180px, ảnh chia sẻ `og-image.jpg` 1200×630. |
